@@ -1,0 +1,38 @@
+7/11/2026
+Design inspiration: short on illusion bowling
+Want to make something similar but unique
+Comments say that the levels are made based on fixed win conditions where angle has to be at a specific point
+I want to do it so as long as the path is valid, the ball can go allowing for unique solutions. 
+
+7/12/2026
+How to do this?
+Panda3D is probably best bet
+Idea: get a "screenshot" of the current window and analyze the pixels. Determine if the path is valid
+by seeing if its invalid (too much background or too dark/light)
+Have to figure out dark/light so the ball can also simulate whether it gets blocked or falls
+Learning Pandas3D right now. Goal is to get the logic down
+Unknown: how to determine path
+
+7/18/2026
+Path idea: get the 2D and 3D velocity and path. Teleport if the path is possible.
+Calculate path by comparing the 2D and 3D path and using the 3D path to modify the 2D path to the right yet
+Another issue is scaling. Ball could change sizes based on distance which can break illusion
+
+7/19/2026
+Idea: fake ball. Could break illusion if it doesn't look like its moving, but its possible
+And could also send a cam from the ray to the ball's final position. The the block the ray connects to can be compared to the ball's current position making it accurate
+Another thing: when taking the screenshot, the borders and a margin of safety will remain the color of the shading but the middle will be a certain color that is unique to that specific piece and side
+This way I can identify the side and which block the ball goes to and do proper teleportation
+Just realized. The ray cam can be done to determine where to teleport to.
+
+8/3/2026
+Many ideas, hard to implement. It is stored (designed a plan with AI), concepts will be added along the way
+Like time reverts and portals
+For now, need to focus on key components
+Thinking of changing something important: the camera moves right now. What if, the camera doesn't move, but the objects is what rotates? 
+That means gravity stays the same. 
+Also level designer
+"Trust only your eyes"
+
+8/4/2026
+New idea: rather than a ball, player controls. 

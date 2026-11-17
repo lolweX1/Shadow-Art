@@ -1,0 +1,30 @@
+{
+    "levels": {
+        "1": {
+            "design": {
+                "objects": [
+                    {
+                        "type": "", 
+                        "position": [0, 0, 0],
+                        "scale": [1, 1, 1],
+                        "hpr": [0, 0, 0],
+                        "identity-color": [255, 255, 255]
+                    }
+                ],
+                "ball-starting-position": [0, 0, 0]
+            },
+            "meta-data": {
+                "map-size": [],
+                "camera": {
+                    "distance": 0.0,
+                    "fov": 60
+                },
+                "block-color": []
+            },
+            "rules": {
+                "gap-tolerance": 0,
+                "shading-tolerance": 0
+            }
+        }
+    }
+}
